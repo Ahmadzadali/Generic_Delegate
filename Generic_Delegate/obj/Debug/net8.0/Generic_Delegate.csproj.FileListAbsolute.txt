@@ -1,0 +1,14 @@
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\bin\Debug\net8.0\Generic_Delegate.exe
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\bin\Debug\net8.0\Generic_Delegate.deps.json
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\bin\Debug\net8.0\Generic_Delegate.runtimeconfig.json
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\bin\Debug\net8.0\Generic_Delegate.dll
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\bin\Debug\net8.0\Generic_Delegate.pdb
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\obj\Debug\net8.0\Generic_Delegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\obj\Debug\net8.0\Generic_Delegate.AssemblyInfoInputs.cache
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\obj\Debug\net8.0\Generic_Delegate.AssemblyInfo.cs
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\obj\Debug\net8.0\Generic_Delegate.csproj.CoreCompileInputs.cache
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\obj\Debug\net8.0\Generic_Delegate.dll
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\obj\Debug\net8.0\refint\Generic_Delegate.dll
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\obj\Debug\net8.0\Generic_Delegate.pdb
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\obj\Debug\net8.0\Generic_Delegate.genruntimeconfig.cache
+C:\Users\Murad\source\repos\Generic_Delegate\Generic_Delegate\obj\Debug\net8.0\ref\Generic_Delegate.dll

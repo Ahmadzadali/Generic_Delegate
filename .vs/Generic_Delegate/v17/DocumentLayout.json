@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|c:\\users\\murad\\source\\repos\\generic_delegate\\generic_delegate\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|solutionrelative:generic_delegate\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|c:\\users\\murad\\source\\repos\\generic_delegate\\generic_delegate\\delegates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|solutionrelative:generic_delegate\\delegates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|c:\\users\\murad\\source\\repos\\generic_delegate\\generic_delegate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|solutionrelative:generic_delegate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|c:\\users\\murad\\source\\repos\\generic_delegate\\generic_delegate\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|solutionrelative:generic_delegate\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|c:\\users\\murad\\source\\repos\\generic_delegate\\generic_delegate\\services\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|solutionrelative:generic_delegate\\services\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|c:\\users\\murad\\source\\repos\\generic_delegate\\generic_delegate\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|solutionrelative:generic_delegate\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|c:\\users\\murad\\source\\repos\\generic_delegate\\generic_delegate\\generic_delegate.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|solutionrelative:generic_delegate\\generic_delegate.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|c:\\users\\murad\\source\\repos\\generic_delegate\\generic_delegate\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|solutionrelative:generic_delegate\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|c:\\users\\murad\\source\\repos\\generic_delegate\\generic_delegate\\exception\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E66F2807-9FF9-4E1D-A41E-2FD39BC9D8F9}|Generic_Delegate\\Generic_Delegate.csproj|solutionrelative:generic_delegate\\exception\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Generic_Delegate\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Generic_Delegate\\Services\\CategoryService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwDEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:06:49.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Generic_Delegate\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Services\\ProductService.cs",
+              "RelativeToolTip": "Generic_Delegate\\Services\\ProductService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:06:41.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBaseService.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Services\\IBaseService.cs",
+              "RelativeDocumentMoniker": "Generic_Delegate\\Services\\IBaseService.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Services\\IBaseService.cs",
+              "RelativeToolTip": "Generic_Delegate\\Services\\IBaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:02:44.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Generic_Delegate\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Models\\Product.cs",
+              "RelativeToolTip": "Generic_Delegate\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T17:57:31.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Generic_Delegate\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Models\\Category.cs",
+              "RelativeToolTip": "Generic_Delegate\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T17:56:50.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delegates.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Delegates.cs",
+              "RelativeDocumentMoniker": "Generic_Delegate\\Delegates.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Delegates.cs",
+              "RelativeToolTip": "Generic_Delegate\\Delegates.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:43:10.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Program.cs",
+              "RelativeDocumentMoniker": "Generic_Delegate\\Program.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Program.cs",
+              "RelativeToolTip": "Generic_Delegate\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T17:55:09.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Generic_Delegate.csproj",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Generic_Delegate.csproj",
+              "RelativeDocumentMoniker": "Generic_Delegate\\Generic_Delegate.csproj",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Generic_Delegate.csproj",
+              "RelativeToolTip": "Generic_Delegate\\Generic_Delegate.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-15T18:02:26.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Exception\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Generic_Delegate\\Exception\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Generic_Delegate\\Generic_Delegate\\Exception\\NotFoundException.cs",
+              "RelativeToolTip": "Generic_Delegate\\Exception\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:08:43.733Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
